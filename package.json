@@ -1,0 +1,17 @@
+{
+  "name": "control-backend",
+  "version": "1.0.0",
+  "description": "CONTROL App — Stripe payment backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.102.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "stripe": "^14.25.0"
+  }
+}
